@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jinming Pan · Tongji University</title>
+<meta name="description" content="Jinming Pan, PhD student in computer science at Tongji University, Shanghai. Research in 3D reconstruction, SLAM and sensor calibration.">
+<link rel="canonical" href="https://jinmingpan.github.io/">
+<link rel="icon" href="mark.svg">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#162f3d;--accent:#006f71;--line:#d9e2e1;--soft:#506471}
+body{background:#fcfcf9;color:var(--ink);font:16px/1.65 system-ui,sans-serif;margin:0 auto;width:min(1040px,88%)}
+a{color:var(--accent);text-decoration:none;text-underline-offset:5px}
+a:hover,a:focus-visible{text-decoration:underline}
+header,nav,footer,.links,.brand{display:flex;align-items:center;gap:26px}
+header,footer{justify-content:space-between;padding:24px 0;font-size:14px}
+header{border-bottom:1px solid var(--line)}
+.brand{gap:12px;font-weight:600;letter-spacing:.01em}
+nav a{color:var(--ink)}
+h1,h2,h3,p{margin:0}
+h1,h2{font:normal 36px/1.12 Georgia,serif;letter-spacing:-.035em}
+h1{font-size:clamp(min(14vw,55px),6vw,78px);margin:0 0 14px}
+.intro{padding:72px 0 68px;display:grid;grid-template-columns:1.08fr 1fr;align-items:center;gap:22px}
+.intro p{max-width:48ch;color:var(--soft);margin:22px 0 26px;font-size:17px}
+.role{font-size:18px;color:var(--accent);font-weight:500}
+.links{font-size:15px;gap:22px;flex-wrap:wrap;font-weight:550}
+.links a,article a{display:inline-flex;align-items:center;gap:8px}
+svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.scene{aspect-ratio:560/370;background:url(scene.svg) center/contain no-repeat;width:100%;height:auto;display:block}
+section{border-top:1px solid var(--line);padding:38px 0 46px;display:grid;grid-template-columns:26% 1fr}
+h3{font-size:18px;font-weight:600;letter-spacing:-.02em;line-height:1.4}
+article p{color:var(--soft);margin-top:7px;max-width:70ch}
+article+article{margin-top:24px}
+article a{margin-top:14px;font-size:15px;font-weight:550}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:13px}
+@media(max-width:790px){.intro{grid-template-columns:1fr;padding:46px 0 30px;gap:8px}.scene{max-width:420px;margin:auto}.intro p{max-width:58ch}section{grid-template-columns:1fr;gap:25px;padding:30px 0}h2{font-size:31px}nav{gap:16px}.role{font-size:16px}.links{gap:12px 19px;font-size:14px}header,footer{gap:8px;flex-wrap:wrap}header{padding:18px 0}.brand span{display:none}}
+</style>
+</head>
+<body>
+<header><div class="brand"><img src="mark.svg" width="36" height="36" alt="JP"><span>Jinming Pan</span></div><nav><a href="#research">Research</a><a href="#projects">Projects</a><a href="mailto:panjinming@tongji.edu.cn">Contact</a></nav></header>
+<main>
+<div class="intro"><div>
+<h1>Jinming Pan</h1>
+<div class="role">PhD Student in Computer Science</div>
+<p>At <a href="https://www.tongji.edu.cn/">Tongji University</a> in Shanghai, China, I study how cameras and LiDAR sensors can work together to recover 3D geometry and track motion.</p>
+<div class="links"><a href="mailto:panjinming@tongji.edu.cn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>panjinming@tongji.edu.cn</a><a href="https://github.com/JinmingPan">GitHub <span aria-hidden="true">↗</span></a></div>
+</div><div class="scene" role="img" aria-label="Tom and Jerry with a camera and a calibration board"></div></div>
+<section id="research"><h2>Research</h2><div>
+<article><h3>3D reconstruction</h3><p>I study how feed-forward models infer camera poses and scene geometry from multiple images, with a particular interest in panoramic views.</p></article>
+<article><h3>Sensor calibration</h3><p>How can we distinguish a shift in a sensor’s mounting position from an error in the reconstructed scene? I explore this question in targetless calibration of panoramic cameras and LiDAR.</p></article>
+<article><h3>Simultaneous localization and mapping (SLAM)</h3><p>I’m interested in how visual, inertial and LiDAR measurements complement one another when estimating motion and building consistent maps.</p></article>
+</div></section>
+<section id="projects"><h2>Projects</h2><article><h3>Feed-forward 3D scene reconstruction</h3><p>A companion website for our survey, with a collection of methods, references and evaluation results.</p><a href="https://ff3d-reconstruction.github.io/">Explore the project <span aria-hidden="true">↗</span></a></article></section>
+</main>
+<footer><span>Jinming Pan · Tongji University</span><a href="#">Back to top ↑</a></footer>
+
+</body></html>
