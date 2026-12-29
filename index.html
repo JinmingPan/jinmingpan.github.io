@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Jinming Pan · Tongji University</title>
+<title>Jinming Pan (潘金铭) · Tongji University</title>
 <meta name="description" content="Jinming Pan, PhD student in computer science at Tongji University, Shanghai. Research in 3D reconstruction, SLAM and sensor calibration.">
 <link rel="canonical" href="https://jinmingpan.github.io/">
-<link rel="icon" href="mark.svg">
+<link rel="icon" href="geometry.svg">
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#fffefa;color:#222d36;font:16px/1.72 system-ui,sans-serif}
@@ -21,14 +21,14 @@ header,section,footer,.intro{max-width:760px;width:65%;margin:auto}
 header,nav,.links,footer{display:flex;align-items:center;justify-content:space-between;gap:26px;font-size:14px}
 header{padding:26px 0}
 header a{color:#2b3032;font-weight:500}
-.brand{font:bold 23px Georgia,serif;letter-spacing:-1px}
-.intro{display:flex;justify-content:center;text-align:center;padding:46px 0 55px}
-.intro>div{max-width:570px}
-h1,h2{font:normal 34px/1.1 Georgia,serif;letter-spacing:-.04em}
-h1{font-size:clamp(54px,5.6vw,80px)}
-.role{font-weight:550;color:#85472e;margin:12px 0 20px;font-size:17px}
-.intro p{font-size:17px}
-.links{justify-content:center;flex-wrap:wrap;gap:10px 22px;font-size:15px;font-weight:600;margin-top:22px}
+.brand{display:flex;align-items:center;gap:15px;font:normal clamp(30px,3vw,40px)/1.25 Georgia,serif;letter-spacing:-.035em}
+.brand span{font:500 .59em/1.3 "Songti SC",SimSun,"Noto Serif CJK SC",serif;letter-spacing:.08em;white-space:nowrap;color:#534c42;border-left:1px solid #cfc6b5;padding-left:15px}
+header{padding:40px 0 25px;border-bottom:1px solid #e5dfd7}
+.intro{padding:32px 0 34px}
+h2{font:normal 32px/1.1 Georgia,serif;letter-spacing:-.04em}
+.intro p{font-size:17px;max-width:67ch}
+.intro p+p{margin-top:12px}
+.links{justify-content:flex-start;flex-wrap:wrap;gap:10px 22px;font-size:15px;font-weight:600;margin-top:22px}
 .links a{display:inline-flex;align-items:center;gap:7px}
 svg{width:18px;height:18px;stroke:currentColor;stroke-width:1.65;fill:none}
 section{display:grid;grid-template-columns:26% 1fr;padding:34px 0;border-top:1px solid #e5dfd7}
@@ -38,28 +38,29 @@ article p{margin-top:6px;color:#354350}
 article+article{margin-top:26px}
 article a{display:inline-block;margin-top:10px;font-weight:550}
 footer{font-size:13px;padding:24px 0 36px;flex-wrap:wrap;gap:10px}
+@media(min-width:1021px){body:before,body:after{mask-image:linear-gradient(to right,black 12%,#0002 max(17.5%,50% - 380px),#0002 min(82.5%,50% + 380px),black 88%)}}
 @media(min-aspect-ratio:19/9){body:before,body:after{background-size:100% 118vh}}
 @media(max-width:1020px){header,section,footer,.intro{width:82%}body:before,body:after{opacity:.64}section{grid-template-columns:1fr;gap:22px}}
 @media(max-width:620px){
 header,section,footer,.intro{width:88%}
 body:before,body:after{background-size:100% auto;opacity:.66}
-header{padding:16px 0;gap:10px}nav{font-size:13px;gap:16px}
-.intro{padding:42px 0 32px}h1{font-size:clamp(44px,12vw,58px)}
-.role,.intro p{font-size:16px}.links{font-size:14px;gap:12px}
+header{padding:25px 0 16px;gap:14px;align-items:flex-start;flex-direction:column}nav{font-size:14px;gap:23px}
+.brand{font-size:clamp(27px,7.8vw,34px);gap:12px}.brand span{padding-left:12px}
+.intro{padding:24px 0 28px}
+.intro p{font-size:16px}.links{font-size:14px;gap:12px}
 h2{font-size:30px}section{padding:26px 0}footer{font-size:12px}
 }
 </style>
 </head>
 <body><div class="hero">
-<header><span class="brand">JP.</span><nav><a href="#research">Research</a><a href="#projects">Projects</a><a href="mailto:panjinming@tongji.edu.cn">Contact</a></nav></header>
+<header><h1 class="brand">Jinming Pan <span lang="zh-Hans">潘金铭</span></h1><nav><a href="#research">Research</a><a href="#projects">Projects</a><a href="mailto:panjinming@tongji.edu.cn">Contact</a></nav></header>
 <div class="intro"><div>
-<h1>Jinming Pan</h1>
-<div class="role">PhD Student in Computer Science</div>
-<p>I study computer vision at <a href="https://www.tongji.edu.cn/">Tongji University</a> in Shanghai, China. My research explores how cameras and LiDAR sensors can work together to recover 3D geometry and track motion.</p>
+<p>I am a PhD student in computer science at <a href="https://www.tongji.edu.cn/">Tongji University</a> in Shanghai, China. My research interests include 3D reconstruction, sensor calibration, and simultaneous localization and mapping (SLAM).</p>
+<p>I currently work on calibrating panoramic cameras and LiDAR without dedicated targets. I study how errors in 3D reconstruction affect the estimated position and orientation of one sensor relative to the other.</p>
 <div class="links"><a href="mailto:panjinming@tongji.edu.cn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>panjinming@tongji.edu.cn</a><a href="https://github.com/JinmingPan">GitHub <span aria-hidden="true">↗</span></a></div>
 </div></div></div><main><section id="research"><h2>Research</h2><div>
 <article><h3>3D reconstruction</h3><p>I study how feed-forward models infer camera poses and scene geometry from multiple images, with a particular interest in panoramic views.</p></article>
-<article><h3>Sensor calibration</h3><p>How can we distinguish a shift in a sensor’s mounting position from an error in the reconstructed scene? I explore this question in targetless calibration of panoramic cameras and LiDAR.</p></article>
+<article><h3>Sensor calibration</h3><p>I use image edges and laser scans to check whether a calibration remains accurate across viewing directions and distances.</p></article>
 <article><h3>Simultaneous localization and mapping (SLAM)</h3><p>I’m interested in how visual, inertial and LiDAR measurements complement one another when estimating motion and building consistent maps.</p></article>
 </div></section>
 <section id="projects"><h2>Projects</h2><article><h3>Feed-forward 3D scene reconstruction</h3><p>A companion website for our survey, with a collection of methods, references and evaluation results.</p><a href="https://ff3d-reconstruction.github.io/">Explore the project <span aria-hidden="true">↗</span></a></article></section>
@@ -67,5 +68,3 @@ h2{font-size:30px}section{padding:26px 0}footer{font-size:12px}
 <footer><span>Jinming Pan · Tongji University</span><details><summary style="cursor:pointer">Artwork credits</summary><a href="https://es.wallpapers.com/imagenes/imagendivertida-de-tom-y-jerry-83dwv92ymptb9mrb.html">10</a> · <a href="https://grizly.club/bez_fona/48063-kartinki-tom-i-dzherri-bez-fona-54-foto.html">11</a> · <a href="https://7fon.club/11635-tom-i-dzherri-na-belom-fone-v-horoshem-kachestve.html">15</a> · <a href="https://getwallpapers.com/collection/tom-jerry-wallpapers">16</a></details><a href="#">Back to top ↑</a></footer>
 
 </body></html>
-
-
