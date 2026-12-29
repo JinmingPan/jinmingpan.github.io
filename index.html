@@ -37,28 +37,43 @@ h3{font-size:18px;letter-spacing:-.02em;line-height:1.35}
 article p{margin-top:6px;color:#354350}
 article+article{margin-top:26px}
 article a{display:inline-block;margin-top:10px;font-weight:550}
-footer{font-size:13px;padding:24px 0 36px;flex-wrap:wrap;gap:10px}
+footer{justify-content:flex-end;font-size:13px;padding:24px 0 36px;flex-wrap:wrap;gap:10px}
 @media(min-width:1021px){body:before,body:after{mask-image:linear-gradient(to right,black 12%,#0002 max(17.5%,50% - 380px),#0002 min(82.5%,50% + 380px),black 88%)}}
 @media(min-aspect-ratio:19/9){body:before,body:after{background-size:100% 118vh}}
 @media(max-width:1020px){header,section,footer,.intro{width:82%}body:before,body:after{opacity:.64}section{grid-template-columns:1fr;gap:22px}}
 @media(max-width:620px){
 header,section,footer,.intro{width:88%}
 body:before,body:after{background-size:100% auto;opacity:.66}
-header{padding:25px 0 16px;gap:14px;align-items:flex-start;flex-direction:column}nav{font-size:14px;gap:23px}
+header{padding:25px 0 16px;gap:14px;align-items:flex-start;flex-direction:column}nav{font-size:14px;gap:10px 18px;flex-wrap:wrap}
 .brand{font-size:clamp(27px,7.8vw,34px);gap:12px}.brand span{padding-left:12px}
 .intro{padding:24px 0 28px}
 .intro p{font-size:16px}.links{font-size:14px;gap:12px}
 h2{font-size:30px}section{padding:26px 0}footer{font-size:12px}
 }
+#publications h3 a{font-size:inherit;margin:0;color:inherit;font-weight:inherit}
+#publications h3 a:hover{color:#864531}
+#publications p{font-size:15px;line-height:1.6}
+#publications .resources{display:flex;gap:22px}
+@media(max-width:370px){nav{font-size:13px;gap:10px}}
 </style>
 </head>
 <body><div class="hero">
-<header><h1 class="brand">Jinming Pan <span lang="zh-Hans">潘金铭</span></h1><nav><a href="#research">Research</a><a href="#projects">Projects</a><a href="mailto:panjinming@tongji.edu.cn">Contact</a></nav></header>
+<header><h1 class="brand">Jinming Pan <span lang="zh-Hans">潘金铭</span></h1><nav><a href="#publications">Publications</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="mailto:panjinming@tongji.edu.cn">Contact</a></nav></header>
 <div class="intro"><div>
 <p>I am a PhD student in computer science at <a href="https://www.tongji.edu.cn/">Tongji University</a> in Shanghai, China. My research interests span spatial intelligence, 3D computer vision, simultaneous localization and mapping (SLAM), and multi-sensor perception.</p>
 <p>I study how robots can use cameras, LiDAR, and inertial sensors to estimate motion and reconstruct their surroundings. My current work focuses on feed-forward 3D reconstruction and targetless calibration of panoramic cameras and LiDAR.</p>
 <div class="links"><a href="mailto:panjinming@tongji.edu.cn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>panjinming@tongji.edu.cn</a><a href="https://github.com/JinmingPan">GitHub <span aria-hidden="true">↗</span></a></div>
-</div></div></div><main><section id="research"><h2>Research interests</h2><div>
+</div></div></div><main>
+<section id="publications">
+<h2>Publications</h2>
+<article>
+<h3><a href="https://doi.org/10.1016/j.tust.2025.107255">Robust and reliable localization using pyramidal visual map for on-track robot in underground metro tunnel</a></h3>
+<p><strong>Jinming Pan</strong>, Jie Meng, Feng Feng, Shuheng Wang, and Zhaozheng Hu</p>
+<p><em>Tunnelling and Underground Space Technology</em>, vol. 169, article 107255, March 2026.</p>
+<div class="resources"><a href="https://doi.org/10.1016/j.tust.2025.107255">Paper ↗</a><a href="https://github.com/JinmingPan/Tunnel_Localization_Algorithm">GitHub Code ↗</a></div>
+</article>
+</section>
+<section id="research"><h2>Research interests</h2><div>
 <article><h3>Spatial intelligence and 3D vision</h3><p>How can a robot connect what it sees from different viewpoints into a coherent understanding of a scene? I’m interested in spatial reasoning, scene representations, and panoramic perception.</p></article>
 <article><h3>3D reconstruction</h3><p>I study feed-forward models that recover camera poses and scene geometry from multiple images, especially when the views overlap only slightly.</p></article>
 <article><h3>SLAM and multi-sensor fusion</h3><p>I’m interested in combining visual, inertial, and LiDAR measurements to track motion and build consistent maps when individual sensors provide incomplete information.</p></article>
@@ -66,6 +81,6 @@ h2{font-size:30px}section{padding:26px 0}footer{font-size:12px}
 </div></section>
 <section id="projects"><h2>Projects</h2><article><h3>Feed-forward 3D scene reconstruction</h3><p>A companion website for our survey, with a collection of methods, references and evaluation results.</p><a href="https://ff3d-reconstruction.github.io/">Explore the project <span aria-hidden="true">↗</span></a></article></section>
 </main>
-<footer><span>Jinming Pan · Tongji University</span><details><summary style="cursor:pointer">Artwork credits</summary><a href="https://es.wallpapers.com/imagenes/imagendivertida-de-tom-y-jerry-83dwv92ymptb9mrb.html">10</a> · <a href="https://grizly.club/bez_fona/48063-kartinki-tom-i-dzherri-bez-fona-54-foto.html">11</a> · <a href="https://7fon.club/11635-tom-i-dzherri-na-belom-fone-v-horoshem-kachestve.html">15</a> · <a href="https://getwallpapers.com/collection/tom-jerry-wallpapers">16</a></details><a href="#">Back to top ↑</a></footer>
+<footer><a href="#">Back to top ↑</a></footer>
 
 </body></html>
